@@ -2,6 +2,8 @@
 
 **Status: Version 1.1, educational simulation**
 
+![Dashboard preview](Dashboard_Preview.png)
+
 ## Scenario
 Northstar Health Group is a fictional outpatient healthcare organization with five clinics, 500 employees and 50,000 patients. The assessment covers 10 assets: the electronic health record (EHR), Microsoft 365, vendor services, workforce endpoints, connected medical devices, the backup platform, AI tools, the identity directory, the patient portal and the clinic network. All assumptions are synthetic; no actual patient or employer data is used.
 
@@ -12,10 +14,10 @@ Identify risks to confidentiality, integrity and availability of electronic prot
 
 | File | Purpose |
 |---|---|
+| [Healthcare_GRC_Executive_Summary.pdf](Healthcare_GRC_Executive_Summary.pdf) | One-page summary for leadership: priority findings, recommended investment and the decision requested |
+| [Healthcare_GRC_Risk_Management.xlsx](Healthcare_GRC_Risk_Management.xlsx) | Working risk workbook (seven sheets, listed below) |
 | [Risk_Register.csv](Risk_Register.csv) | Export of the Risk Register, with asset names joined from Asset Inventory for readability on GitHub |
-| Healthcare_GRC_Executive_Summary.pdf | One-page summary for leadership (prepared; upload pending) |
-| Healthcare_GRC_Risk_Management.xlsx | Working risk workbook (prepared; upload pending) |
-| Dashboard_Preview.png | Dashboard preview (prepared; upload pending) |
+| [Dashboard_Preview.png](Dashboard_Preview.png) | Image of the workbook dashboard |
 
 ### Workbook sheets
 
