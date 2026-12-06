@@ -1,0 +1,7 @@
+ID,Asset,Threat,Vulnerability assumption,Likelihood,Impact,Inherent score,Rating,Existing controls,Current residual risk,Proposed treatment,Proposed owner,Target likelihood,Target impact,Target score,Validation evidence,Status
+R01,EHR,Ransomware,Unverified recovery capability,4,5,20,Critical,Unknown,Unknown,Test isolated backups and deploy endpoint detection,IT Security,2,5,10,Successful recovery exercise,Proposed
+R02,Microsoft 365,Phishing,Inconsistent MFA assumed,5,4,20,Critical,Unknown,Unknown,Enforce phishing resistant MFA and train workforce,Identity team,2,4,8,MFA coverage report and exercise results,Proposed
+R03,EHR,Unauthorized access,Excessive permissions assumed,4,5,20,Critical,Unknown,Unknown,Review roles and audit access logs,Privacy and IT,2,5,10,Access review records and log review,Proposed
+R04,Vendor services,Data breach,Unverified vendor safeguards,3,5,15,Critical,Unknown,Unknown,Review vendor safeguards and applicable business associate agreements,Vendor risk team,2,5,10,Vendor assessment and agreement review,Proposed
+R05,Laptops,Loss or theft,Encryption coverage unknown,3,4,12,High,Unknown,Unknown,Verify full disk encryption and device management,Endpoint team,3,2,6,Encryption compliance report,Proposed
+R06,Workforce endpoints,Exploitation,Delayed patching assumed,4,4,16,Critical,Unknown,Unknown,Establish patch deadlines and vulnerability tracking,IT Operations,2,4,8,Patch compliance and scan reports,Proposed
