@@ -35,3 +35,5 @@ I used the NIST AI Risk Management Framework to assess a proposed scheduling ass
 The Excel dashboard compares each risk’s initial score with its target. The projected 49.4% reduction in the average score assumes the proposed controls work as planned.
 
 ![Northstar risk dashboard showing the distribution of 15 risks by likelihood and impact and comparing initial scores with treatment targets](01_Risk_Assessment/Dashboard_Preview.png)
+
+*Updated December 28, 2026* · [MIT License](LICENSE)

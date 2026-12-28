@@ -1,6 +1,6 @@
 # Third Party Vendor Risk Assessment
 
-**Luke Cornelius | Healthcare GRC Portfolio | Project 3 | December 2026**
+**Luke Cornelius | Healthcare GRC Portfolio | Project 3 | Updated December 28, 2026**
 
 [Read the decision memo](Northstar_Vendor_Decision.pdf) · [Open the assessment workbook](Northstar_Vendor_Assessment.xlsx)
 
@@ -42,3 +42,5 @@ Use a copy of the workbook. Each step simulates new evidence and builds on the p
 5. Set H13 to **Supported** to simulate correcting and retesting privileged access. The score reaches 87% and the decision changes to **Refer for review**. Privacy and Security still need to address the remaining findings and document an approval decision before live access.
 
 The **Method** tab explains the assumptions and links to [HHS guidance on business associates](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html), [minimum necessary guidance](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/minimum-necessary-requirement/index.html) and the regulatory text.
+
+[← HIPAA gap analysis](../02_HIPAA_Gap_Analysis) · [Portfolio home](../README.md) · [AI governance →](../04_Healthcare_AI_Governance)

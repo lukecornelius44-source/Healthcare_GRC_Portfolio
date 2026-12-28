@@ -1,6 +1,6 @@
 # Healthcare AI Governance
 
-**Luke Cornelius | Healthcare GRC Portfolio | Project 4 | December 2026**
+**Luke Cornelius | Healthcare GRC Portfolio | Project 4 | Updated December 28, 2026**
 
 [Decision memo and staff policy](Northstar_AI_Policy.pdf) · [Assessment workbook](Northstar_AI_Governance.xlsx) · [Python simulation](ai_control_test.py) · [Verification tests](test_ai_control.py)
 
@@ -58,3 +58,5 @@ I used the four functions of the [NIST AI Risk Management Framework 1.0](https:/
 The **Method** tab includes the detailed references. As in [Project 2](https://github.com/lukecornelius44-source/Healthcare_GRC_Portfolio/tree/main/02_HIPAA_Gap_Analysis), unavailable evidence stays open. A future AI supplier would need its own review using the approach in [Project 3](https://github.com/lukecornelius44-source/Healthcare_GRC_Portfolio/tree/main/03_Vendor_Risk_Assessment).
 
 The proposed controls and approval rules are assumptions for this case. The workbook neither certifies compliance nor authorizes live use.
+
+[← Vendor risk](../03_Vendor_Risk_Assessment) · [Portfolio home](../README.md)

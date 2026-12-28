@@ -1,6 +1,6 @@
 # HIPAA Security Compliance Gap Analysis
 
-**Luke Cornelius | Healthcare GRC Portfolio | Project 2 | December 2026**
+**Luke Cornelius | Healthcare GRC Portfolio | Project 2 | Updated December 28, 2026**
 
 [Read the executive summary](Northstar_Executive_Summary.pdf) · [Open the Excel workbook](Northstar_HIPAA_Gap_Analysis.xlsx)
 
@@ -36,3 +36,4 @@ In a copy of the workbook, change the limit in cell C6 of **Access test** from 4
 
 **Method** explains the rating criteria and links to the [HHS summary of the Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html) and the regulatory text. The access test uses [45 CFR § 164.308(a)(3)(ii)(C)](https://www.law.cornell.edu/cfr/text/45/164.308). The remaining checks use fictional observations described in the workbook.
 
+[← Risk assessment](../01_Risk_Assessment) · [Portfolio home](../README.md) · [Vendor risk →](../03_Vendor_Risk_Assessment)

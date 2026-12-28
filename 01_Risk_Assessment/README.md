@@ -1,6 +1,8 @@
 # Healthcare Cybersecurity Risk Assessment
 
-**Status: Version 1.1, educational simulation**
+**Luke Cornelius | Healthcare GRC Portfolio | Project 1 | Updated December 28, 2026**
+
+*Version 1.1 · Educational simulation*
 
 ![Dashboard preview](Dashboard_Preview.png)
 
@@ -67,3 +69,5 @@ Likelihood: 1 rare, 2 unlikely, 3 possible, 4 likely, 5 almost certain. Impact: 
 
 ## Limitations
 This qualitative scoring model is a project assumption, not a scoring method mandated by NIST or HIPAA. Framework mappings are illustrative. All data, costs, deadlines and scores are synthetic. No compliance determination or actual control testing has been performed.
+
+[Portfolio home](../README.md) · [HIPAA gap analysis →](../02_HIPAA_Gap_Analysis)
