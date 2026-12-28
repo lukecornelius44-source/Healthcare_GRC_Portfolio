@@ -13,7 +13,7 @@ I am currently pursuing CompTIA Security+ certification.
 1. Healthcare Cybersecurity Risk Assessment
 2. [HIPAA Security Compliance Gap Analysis](02_HIPAA_Gap_Analysis)
 3. [Third Party Vendor Risk Assessment](03_Vendor_Risk_Assessment)
-4. Healthcare AI Governance
+4. [Healthcare AI Governance](04_Healthcare_AI_Governance)
 
 ## Frameworks and Standards
 
